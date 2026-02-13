@@ -1,0 +1,22 @@
+{
+  "buildCommand": "pnpm run build",
+  "installCommand": "pnpm install",
+  "framework": "nextjs",
+  "outputDirectory": ".next",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    }
+  ],
+  "env": {
+    "NEXT_PUBLIC_BASE_URL": "https://anonymiketech.online",
+    "NEXT_PUBLIC_API_URL": "https://anonymiketech.online/api",
+    "NEXT_PUBLIC_DEPLOYMENT_ID": "production"
+  }
+}
